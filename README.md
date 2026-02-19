@@ -1,5 +1,5 @@
 # Coffee-Shop Data Analysis Using PostgreSQL
-![Spotify Logo](https://github.com/mahfuz27march/Coffee-Shop/blob/main/571013322_122147151518822748_7685208681302532747_n.jpg)
+![Roast & Toast Logo](https://github.com/mahfuz27march/Coffee-Shop/blob/main/571013322_122147151518822748_7685208681302532747_n.jpg)
 
 
 # Table create and Data import
@@ -40,7 +40,7 @@ create table sales(
 	constraint fk_customers foreign key(customer_id) references customers(customer_id)
 );
 ```
-### There are several problems to solve using Postgresql to improve my knowledge where using some window functions, aggregated functions and so on
+# There are several problems to solve using Postgresql to improve my knowledge where using some window functions, aggregated functions and so on
 
 # Q.1 Coffee Consumers Count. How many people in each city are estimated to consume coffee, given that 25% of the population does?
 
