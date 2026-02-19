@@ -1,5 +1,5 @@
 # Coffee-Shop Data Analysis Using PostgreSQL
-![Spotify Logo](https://github.com/mahfuz27march/Spotify-data-analysis/blob/main/spotify_logo.jpg)
+![Spotify Logo](https://github.com/mahfuz27march/Coffee-Shop/blob/main/571013322_122147151518822748_7685208681302532747_n.jpg)
 
 
 # Table create and Data import
