@@ -233,7 +233,7 @@ select
 	last_month_sale,
 	round((current_sale-last_month_sale)::numeric/last_month_sale::numeric *100,2)as growth_ration
 from growth_ratio
-```
 where last_month_sale is not null
+```
 ---------------------------------------------------------------------
 --------------------------End----------------------------------------
