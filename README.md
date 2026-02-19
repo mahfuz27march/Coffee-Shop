@@ -1,8 +1,9 @@
-### Coffee-Shop Data Analysis Using PostgreSQL
+# Coffee-Shop Data Analysis Using PostgreSQL
+![Spotify Logo](https://github.com/mahfuz27march/Spotify-data-analysis/blob/main/spotify_logo.jpg)
 
+
+# Table create and Data import
 ```sql
-Table create-----------
-
 drop table if exists city
 create table city(
 	city_id int primary key,
